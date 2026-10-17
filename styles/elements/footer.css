@@ -1,0 +1,98 @@
+@import url('../global.css');
+
+footer{
+    background-color: var(--color-grey-white);
+    padding-top: 1.3rem;
+    padding-bottom: 0;
+    display: flex;
+    flex-direction: column;
+    color: var(--color-disclaimer-grey);
+}
+
+strong{
+    color: var(--color-lighter-dark);
+}
+strong:hover{
+    color: var(--color-link-blue);
+    text-decoration: underline;
+}
+.logo-and-desc{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.footer-container-a{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.footer-container-a .logo{
+    width: 12rem;
+    height: auto;
+}
+.footer-container-a p{
+    width: 12rem;
+    font-size: 13px;
+    transform: translateX(0.5rem);
+}
+
+.sitemap{
+    display: flex;
+    transform: translateY(-0.8rem);
+}
+
+.sitemap ul{
+    list-style-type: none;
+}
+
+.sitemap ul li{
+    cursor: pointer;
+    width: fit-content;
+    height: fit-content;
+}
+.sitemap ul li:hover{
+    color: var(--color-link-blue);
+    text-decoration: underline;
+}
+
+.made-in-greece{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--color-lighter-dark);
+    margin-top: 0.5rem;
+    background-color: rgb(240, 240, 240);
+}
+
+.made-in-greece .greek-flag{
+    width: 1.2rem;
+    height: auto;
+    margin: 0.5rem;
+}
+
+.copyright-and-legal{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: -0.5rem;
+    color: var(--color-lighter-dark);
+}
+
+
+@media only screen and (max-width: 995px) {
+    .footer-container-a{
+        display: flex;
+        flex-direction: column;
+    }
+
+    .logo-and-desc{
+        margin-bottom: 1.3rem;
+    }
+
+	.sitemap{
+        display: flex;
+        flex-direction: column;
+    }
+}

@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="el">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="styles/global.css">
+  <link rel="stylesheet" href="styles/elements/navbar.css">
+  <link rel="stylesheet" href="styles/elements/footer.css">
+  <link rel="icon" href="./assets/favicon/favicon.ico" type="image/x-icon">
+  <title>Αποφοίτηση Γ΄ Τάξης | ΠΓΗ</title>
+</head>
+<body id="body">
+
+    <!-- NAVBAR -->
+     
+    <div class="navbar">
+        <a href="index.html" aria-label="Home">
+        <img src="assets/logos/Neanias.png" alt="Home" class="logo">
+        </a>
+    </div>
+
+    <div class="full-screen-mobile-navigator" id="mob-nav">
+        <div class="content">
+            <ul class="nav-menu">
+                <li onclick="transferTo('index.html')">Home</li>
+        </div>
+    </div>
+    <!-- END OF NAVBAR -->
+
+    <div class="content">
+        <div class="section-a">
+            <h1 class="centered">Οδηγίες για την μεταφόρτωση αρχείων τελικού βίντεο.</h1>
+            <p class="e-desc">Γράψτε τις οδηγίες σας εδώ.</p>
+        </div>
+    </div>
+        <footer>
+        <div class="footer-container-a">
+            <div class="logo-and-desc">
+                <img src="assets/logos/Neanias.png" alt="home" class="logo" href="index.html" onclick="transferTo('index.html')">
+                <p>The Open Web Engine is an open source tool which you can use to create beautiful, responsive, secure and fast websites and web-applications, whether you can code or not.</p>
+            </div>
+            <div class="sitemap">
+                <ul>
+                    <li><strong>Software & Products</strong></li>
+                    <li>Desktop Editor</li>
+                    <li>IDE</li>
+                    <li>Online Editor</li>
+                    <li onclick="transferTo('https://github.com/ThanosTsoukalas/ThanUI')">ThanUI</li>
+                    <li onclick="transferTo('https://github.com/DimitrisMat96/MatamNET')">MatamNET</li>
+                </ul>
+                <ul>
+                    <li><strong>Support & Help</strong></li>
+                    <li>Youtube Video Tutorials</li>
+                    <li>Documentation</li>
+                    <li>Support Page</li>
+                    <li>Written Tutorials</li>
+                    <li>Code</li>
+                </ul>
+                <ul>
+                    <li><strong>Legal</strong></li>
+                    <li>Privacy Policy</li>
+                    <li>Terms of Use</li>
+                    <li>End User Licence Agreement</li>
+                    <li>Open Source Licencing</li>
+                </ul>
+            </div>
+            <div class="sitemap-mobile">
+                <!-- TODO: fix this -->
+            </div>
+        </div>
+        <div class="made-in-greece">
+            <img src="assets/images/Global/greekflag.png" alt="greek-flag" class="greek-flag">
+            Δημιουργήθηκε στην Ελλάδα!
+        </div>
+        <div class="copyright-and-legal">
+            <p id="copyright-msg"></p>
+        </div>
+    </footer>
+</body>
+</html>

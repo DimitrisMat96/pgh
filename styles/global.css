@@ -1,0 +1,415 @@
+/* 
+	© 2026 Thanos Tsoukalas & Dimitris Matamis
+*/
+
+/* CONFIGURING FONT FACES */
+@import url('https://fonts.cdnfonts.com/css/iciel-gotham');
+
+@font-face {
+	font-family: 'Gotham Book';
+	src: url('../assets/fonts/GothamReg/Gotham/Gotham-Book.otf');
+}
+
+@font-face {
+	font-family: 'Gotham Regular';
+	src: url('../assets/fonts/GothamReg/Gotham/Gotham-Medium.otf');
+}
+
+@font-face {
+	font-family: 'iCielGotham';
+	src: url('../assets/fonts/iciel-gotham-cdnfonts/icielgothammediumregular.otf');
+}
+
+/* START OF GLOBAL STYLES */
+:root {
+	--color-blurple: #7289da;
+	--color-not-quite-black: #23272a;
+	--color-dark: #2c2f33;
+	--color-lighter-dark: #404041;
+	--color-grey-white: #f8f8f8;
+	--color-grey-dark: #242629;
+	--color-actually-black: #000000;
+	--color-fantastic-green: #00ae7a;
+    --color-web-engine-red: rgb(183, 0, 0);
+	--color-web-engine-red-dark: rgb(126, 0, 0);
+	--color-web-engine-red-highlight: rgb(158, 0, 0);
+    --color-really-light-grey: rgb(206, 206, 206);
+	--color-disclaimer-grey: rgb(142, 142, 142);
+	--color-link-blue: rgb(0, 132, 255);
+	--color-input-text-grey: rgb(115, 115, 115);
+	--global-heading-font: 'Gotham Regular';
+	--global-font: 'Gotham Book', 'Helvetica', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+	--global-button-font: 'iCielGotham', 'Gotham Regular', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+	--global-monospace-font: monospace;
+	--global-bold-font: 'iCiel Gotham';
+}
+
+html{
+	height: 100%;
+	letter-spacing: -0.5px;
+	font-size: 16px;
+}
+body {
+	font-family:var(--global-font);
+	color: var(--color-lighter-dark);
+	overflow-x: hidden;
+	justify-content: center;
+	font-weight: 100;
+	margin: 0;
+	padding: 0;
+	height: 100%;
+}
+
+/* ----------------------------------- CONTENT STYLES ----------------------------------- */
+
+.content{
+    margin-top: 3rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 1.5rem;
+}
+
+.content-wrapper{
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+}
+
+/* ----------------------------------- CONTENT ARRANGERS ----------------------------------- */
+
+.options{
+	display: flex;
+	flex-direction: row;
+}
+/* ----------------------------------- BUTTONS ----------------------------------- */
+
+button{
+    font-family: var(--global-button-font);
+
+}
+
+button:hover{
+	cursor: pointer;
+}
+
+.classic-btn{
+    width: fit-content;
+    transform: translateY(-2rem);
+    background-color: var(--color-web-engine-red);
+    color: white;
+    border-radius: 25px;
+    padding: 0.3rem;
+    padding-right: 0.5rem;
+    border: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+	margin: 0.3rem;
+}
+
+.classic-btn:hover{
+    background-color: red;
+}
+
+button ion-icon{
+    color: white;
+    transform: translateY(-1px);
+    font-size: 18px;
+}
+
+.txt-button{
+	color: var(--color-link-blue);
+    font-size: inherit;
+	margin: 0.2rem;
+}
+
+.txt-button:hover
+{
+	text-decoration: underline;
+	cursor: pointer;
+}
+
+.big-footer-btn{
+	display: none;
+	width: 100%;
+	height: 1rem;
+	padding: 1rem;
+	font-size: 20px;
+	align-items: center;
+	justify-content: center;
+	background-color: var(--color-really-light-grey);
+	margin: 0;
+	position: absolute;
+	top: calc(100% - 2rem - 20px + 4px);
+	transform: translateY(calc(2rem + 20px));
+}
+
+.big-footer-btn:hover{
+	cursor: pointer;
+	background-color: var(--color-web-engine-red);
+	color: white;
+}
+
+/* ----------------------------------- LINKS ----------------------------------- */
+
+a{
+    text-decoration: none;
+	color: var(--color-link-blue);
+}
+a:hover{
+	text-decoration: underline;
+}
+
+a ion-icon{
+	color: var(--color-link-blue);
+	font-weight: bold;
+	transform: translateY(5px);
+    font-size: inherit;
+	margin: 0.2rem;
+}
+
+/* ----------------------------------- TEXT ----------------------------------- */
+h1, h2 {
+	font-weight: 200;
+	font-family: var(--global-heading-font);
+	text-align: center;
+}
+
+h1{
+	font-size: 1.8rem;
+}
+
+h2{
+	font-size: 1.6rem;
+}
+p{
+	font-family: var(--global-font);
+	font-size: 1rem;
+}
+
+strong{
+	font-family: var(--global-bold-font);
+	display: inline-block;
+	height: fit-content;
+}
+
+.warning{
+	display: flex;
+	text-align: center;
+	color: var(--color-web-engine-red);
+	font-weight: 400;
+}
+
+.disclaimer{
+    text-align: center;
+    color: var(--color-disclaimer-grey);
+    font-weight: 100;
+    font-size: 14px;
+    margin-top: 5rem;
+    padding: 5rem;
+}
+/* 
+    This is the global definition of "desc". There can be varying definitions in other
+    files 
+*/
+.desc{
+	transform: translateY(-2rem);
+    text-align: center;
+    padding: 1rem;
+    color: var(--color-lighter-dark);
+}
+
+/* There are multiple definitions of "desc" in this codebase, but "e-desc" defines the text, 
+   under a heading, usually located in landing pages and interactions */
+/* TODO: Clean all this mess */
+
+.e-desc{
+	transform: translateY(-1.5rem);
+    text-align: center;
+    padding: 1rem;
+    width: 60rem;
+    color: var(--color-disclaimer-grey);
+}
+
+
+/* 
+	This is a custom ThanUI text tag, and as such, it doesn't have a dot 
+	in the selector. DO NOT ADD A DOT
+*/
+red{
+	color: var(--color-web-engine-red);
+}
+
+/* ----------------------------------- MODIFIER CLASSES ----------------------------------- */
+/* 
+	These classes can be put on any html element to automatically change its properties
+	without additional CSS code.
+*/
+/* "ltext" stands for "light text". It tones down the color of the text */
+.ltext{
+	color: var(--color-disclaimer-grey);
+}
+.tonedown{
+	transform: scale(0.5);
+}
+
+.uncentered{
+	text-align: left;
+}
+
+.centered{
+	text-align: center;
+}
+
+.right-aligned{
+	text-align: right;
+}
+.a1 {
+	animation-delay: 0.2s;
+}
+
+.a2{
+	animation-delay: 0.3s;
+}
+
+.a3{
+	animation-delay: 0.4s;
+}
+
+.a4{
+	animation-delay: 0.5s;
+}
+
+.a5{
+	animation-delay: 0.6s;
+}
+
+/* ----------------------------------- ANIMATIONS AND ANIMATION LOGIC ----------------------------------- */
+
+@keyframes shake {
+	0%, 100% {transform: translateX(0);}
+	10%, 30%, 50%, 70%, 90% {transform: translateX(-10px);}
+	20%, 40%, 60%, 80% {transform: translateX(10px);}
+}
+
+@keyframes footer-btn-slide-in{
+	0%{transform: translateY(calc(2rem + 20px));}
+	100% {transform: translateY(0rem);}
+}
+
+@keyframes intro-bottom-top{
+	0%{transform: translateY(calc(2rem + 20px)); opacity: 0%;}
+	100% {transform: translateY(0rem); opacity: 100%;}
+}
+
+@keyframes mobnav-appear{
+	0%{transform: translateY(-20rem); opacity: 0%;}
+	100% {transform: translateY(0rem); opacity: 100%;}
+}
+
+@keyframes mobnav-disappear{
+	0%{transform: translateY(0); opacity: 100%;}
+	100% {transform: translateY(-20rem); opacity: 0%;}
+}
+
+
+
+/* ----------------------------------- OPTIMIZING FOR MOBILE AND OTHER PLATFORMS ----------------------------------- */
+
+
+/* 
+	Okay... NOW we can start optimizing for mobile!
+*/
+
+
+@media only screen and (max-width: 1049px) {
+	.options{
+		flex-direction: column;
+		align-items: center;
+	}
+}
+
+@media only screen and (max-width: 995px) {
+	html{
+		font-size: 15px;
+	}
+	.e-desc{
+    	width: 42rem;
+	}
+}
+
+
+/* This is the exact tipping point for the call-to-action heading, which in the middle of the animation breaks. 
+   So we are going to decrease the fotn size and the width, so that the red text occupies part of the second line.
+*/
+@media only screen and (max-width: 960px) {
+	h1{
+		max-width: 35rem;
+	}
+}
+
+
+
+@media only screen and (max-width: 800px) {
+	html{
+		font-size: 14px;
+	}
+
+	h1, h2{
+		max-width: 35rem;
+	}
+
+	.slogan{
+		display: flex;
+		flex-direction: column;
+		align-items: center;
+		margin-bottom: -3rem;
+	}
+
+	.e-desc{
+		transform: translateY(0rem);
+    	padding: 1.7rem;
+    	width: 40rem;
+		margin: 1rem;
+	}
+
+	.talking-point .uncentered{
+	    text-align: center;
+    }
+
+    .talking-point .right-aligned{
+	    text-align: center;
+    }
+
+}
+
+@media only screen and (max-width: 600px) {
+	p{
+		font-size: 1.2rem;
+	}
+	.e-desc{
+    	padding: 1.9rem;
+    	width: 33rem;
+		
+	}
+}
+
+
+@media only screen and (max-width: 550px) {
+	.e-desc{
+    	width: 27rem;
+	}
+	.desc{
+		max-width: 27rem;
+	}
+
+}
+
+@media only screen and (max-width: 500px) {
+	html{
+		font-size: 13px;
+	}
+}
