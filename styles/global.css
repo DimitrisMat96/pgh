@@ -82,6 +82,11 @@ body {
 	display: flex;
 	flex-direction: row;
 }
+
+span.blockspam {
+  display: none;
+}
+
 /* ----------------------------------- BUTTONS ----------------------------------- */
 
 button{
