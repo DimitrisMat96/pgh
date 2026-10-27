@@ -84,14 +84,17 @@ body {
 }
 
 span.blockspam {
-  display: none;
+	display: none;
 }
 
+.address {
+	color: var(--color-disclaimer-grey);
+}
 /* ----------------------------------- BUTTONS ----------------------------------- */
 
 button{
     font-family: var(--global-button-font);
-
+	color: var(--color-text-grey);
 }
 
 button:hover{
@@ -111,11 +114,13 @@ button:hover{
     display: flex;
     align-items: center;
 	margin: 0.3rem;
+	scale: 1;
 }
 
 .classic-btn:hover{
     background-color: red;
 }
+
 
 button ion-icon{
     color: white;
@@ -174,9 +179,23 @@ a ion-icon{
 	margin: 0.2rem;
 }
 
+.classic-btn a{
+	text-decoration: none;
+	color: white;
+}
+
+li a{
+	color: var(--color-text-grey);
+	text-decoration: none;
+}
+
+li a:hover{
+	text-decoration: none;
+}
+
 /* ----------------------------------- TEXT ----------------------------------- */
 h1, h2 {
-	font-weight: 200;
+	font-weight: 400;
 	font-family: var(--global-heading-font);
 	text-align: center;
 }
@@ -199,6 +218,10 @@ strong{
 	height: fit-content;
 }
 
+.slogan{
+	display: flex;
+}
+
 .warning{
 	display: flex;
 	text-align: center;
@@ -208,9 +231,9 @@ strong{
 
 .disclaimer{
     text-align: center;
-    color: var(--color-disclaimer-grey);
+    color: var(--color-grey-a);
     font-weight: 100;
-    font-size: 14px;
+    font-size: 15px;
     margin-top: 5rem;
     padding: 5rem;
 }
@@ -222,7 +245,7 @@ strong{
 	transform: translateY(-2rem);
     text-align: center;
     padding: 1rem;
-    color: var(--color-lighter-dark);
+    color: var(--color-text-grey);
 }
 
 /* There are multiple definitions of "desc" in this codebase, but "e-desc" defines the text, 
@@ -234,7 +257,7 @@ strong{
     text-align: center;
     padding: 1rem;
     width: 60rem;
-    color: var(--color-disclaimer-grey);
+    color: var(--color-grey-a);
 }
 
 
@@ -253,7 +276,7 @@ red{
 */
 /* "ltext" stands for "light text". It tones down the color of the text */
 .ltext{
-	color: var(--color-disclaimer-grey);
+	color: var(--color-grey-a);
 }
 .tonedown{
 	transform: scale(0.5);
@@ -261,10 +284,6 @@ red{
 
 .uncentered{
 	text-align: left;
-}
-
-.centered{
-	text-align: center;
 }
 
 .right-aligned{
@@ -346,7 +365,7 @@ red{
 
 
 /* This is the exact tipping point for the call-to-action heading, which in the middle of the animation breaks. 
-   So we are going to decrease the fotn size and the width, so that the red text occupies part of the second line.
+   So we are going to decrease the font size and the width, so that the red text occupies only part of the second line.
 */
 @media only screen and (max-width: 960px) {
 	h1{
@@ -416,3 +435,104 @@ red{
 		font-size: 13px;
 	}
 }
+
+
+@media only screen and (max-width: 470px) {
+	html{
+		font-size: 12px;
+	}
+	h1, h2, p{
+		width: 35rem;
+	}
+}
+
+
+@media only screen and (max-width: 420px) {
+	html{
+		font-size: 11.5px;
+	}
+	h1, h2, p{
+		width: 32rem;
+	}
+	.desc{
+		max-width: 19rem;
+	}
+}
+
+@media only screen and (max-width: 388px) {
+	html{
+		font-size: 11px;
+	}
+	h1, h2, p{
+		width: 31rem;
+	}
+}
+
+@media only screen and (max-width: 360px) {
+	html{
+		font-size: 10.5px;
+	}
+	h1, h2, p{
+		width: 30rem;
+	}
+	.classic-btn{
+		font-size: 1rem;
+	}
+}
+
+
+@media only screen and (max-width: 310px) {
+	html{
+		font-size: 10px;
+	}
+	h1, h2, p{
+		width: 29rem;
+	}
+
+}
+
+@media only screen and (max-width: 305px) {
+	html{
+		font-size: 9px;
+	}
+	h1, h2, p{
+		width: 28rem;
+	}
+
+}
+
+@media only screen and (max-width: 265px) {
+	html{
+		font-size: 8px;
+	}
+	h1, h2, p{
+		width: 27rem;
+	}
+
+}
+
+@media only screen and (max-width: 210px) {
+	html{
+		font-size: 9px;
+	}
+	.content{
+		display: none;
+	}
+	footer{
+		display: none;
+	}
+
+	.cant-be-displayed{
+		display: inline-block;
+		position: relative;
+		top: 2rem;
+		left: 15%;
+		font-size: 2rem;
+		width: 15rem;
+		text-align: center;
+	}
+}
+
+@media only screen and (max-width: 180px) {html{font-size: 7px;}}
+@media only screen and (max-width: 160px) {html{font-size: 6px;}}
+@media only screen and (max-width: 120px) {html{display: none;}}
