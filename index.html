@@ -1,3 +1,4 @@
+<!-- Credits: ThanosTsoukalas -->
 <!doctype html>
 <html lang="el">
 <head>
@@ -20,12 +21,6 @@
         </a>
     </div>
 
-    <div class="full-screen-mobile-navigator" id="mob-nav">
-        <div class="content">
-            <ul class="nav-menu">
-                <li onclick="transferTo('index.html')">Home</li>
-        </div>
-    </div>
     <!-- END OF NAVBAR -->
 
     <div class="content">
@@ -37,22 +32,22 @@
         <footer>
         <div class="footer-container-a">
             <div class="logo-and-desc">
-                <img src="assets/logos/Neanias.png" alt="home" class="logo" href="index.html" onclick="transferTo('index.html')">
+                <a href="index.html">
+                    <img src="assets/logos/Neanias.png" class="logo" href="index.html" alt="home">
+                </a>
                 <p>Το παρόν portal εξυπηρετεί τις ανάγκες συγκέντρωσης media για τη δημιουργία του τελικού αναμνηστικού βίντεο της αποφοίτησης της Γ΄ Γυμνασίου του ΠΓΗ.</p>
             </div>
             <div class="sitemap">
                 <ul>
                     <li><strong>Χρήσιμοι Σύνδεσμοι</strong></li>
-                    <li onclick="transferTo('https://github.com/DimitrisMat96/pgh')"><img src="https://github.com/favicon.ico" alt="" width="16" height="16">Github</li>
-                    <li onclick="transferTo('https://gym-peir-irakl.ira.sch.gr/')"><img src="https://gym-peir-irakl.ira.sch.gr/favicon.ico/" alt="" width="16" height="16">ΠΓΗ</li>
+                    <li><a href="https://github.com/DimitrisMat96">Github</a></li> 
+                    <li><a href="https://gym-peir-irakl.ira.sch.gr/">ΠΓΗ</a></li> 
                 </ul>
                 <ul>
                     <li><strong>Επικοινωνία</strong></li>
-                    <li>Email:<span class="blockspam" aria-hidden="true">PLEASE GO AWAY!</span> em<!-- vnbnbn --->ail@<!-- sdfjsdhfkjypcs -->address.com</li>.
+                    <span class="blockspam" aria-hidden="true">PLEASE GO AWAY!</span>
+                    <span class="address">Email: em<!-- vnbnbn --->ail[at]<!-- sdfjsdhfkjypcs -->add<!-- sdfjsdhfkjypcs -->ress.com</span>
                 </ul>
-            </div>
-            <div class="sitemap-mobile">
-                <!-- TODO: fix this -->
             </div>
         </div>
         <div class="made-in-greece">
@@ -65,4 +60,5 @@
     </footer>
 </body>
 <script src="scripts/globalscript.js"></script>
+<script src="scripts/copyright.js"></script>
 </html>
