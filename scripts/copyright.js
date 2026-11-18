@@ -5,9 +5,9 @@ let currentYear = new Date().getFullYear();
 
 if (number === 1)
 {
-    copyright_msg.innerHTML = "© & ™ " + currentYear.toString() + " Dimitris Matamis & Thanos Tsoukalas";
+    copyright_msg.innerHTML = "© & ™ " + currentYear.toString() + " Neanias & Thanos Tsoukalas";
 }
 else if (number === 2)
 {
-    copyright_msg.innerHTML = "© & ™ "+ currentYear.toString() +" Dimitris Matamis & Thanos Tsoukalas";
+    copyright_msg.innerHTML = "© & ™ "+ currentYear.toString() + " Neanias & Thanos Tsoukalas";
 }
