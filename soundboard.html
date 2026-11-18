@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="el">
+<head>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="styles/elements/navbar.css">
+  <link rel="icon" href="./assets/favicon/favicon.ico" type="image/x-icon">
+  <title>Sound Effects</title>
+  <meta name="robots" content="noindex, nofollow">
+</head>
+
+<body>
+  <!-- Navbar -->
+  <div class="navbar">
+    <a href="index.html" aria-label="Home">
+    <img src="assets/logos/Neanias.png" alt="Home" class="logo">
+    </a>
+  </div>
+
+  <button type="button" data-sound="audio/spanoudakis.mp3">Σπανουδάκης</button>
+  <button type="button" data-sound="smth.mp3">Κάτι</button>
+  <button type="button" data-sound="smth.mp3">Κάτι</button>
+
+  <script>
+    const sounds = new Map();
+
+    document.querySelectorAll("[data-sound]").forEach(button => {
+      button.addEventListener("click", () => {
+        const file = button.dataset.sound;
+
+        // Reuse the audio object, if this sound has played before.
+        if (!sounds.has(file)) {
+          sounds.set(file, new Audio(file));
+        }
+
+        const audio = sounds.get(file);
+        audio.currentTime = 0;
+        audio.play();
+      });
+    });
+  </script>
+</body>
+</html>
