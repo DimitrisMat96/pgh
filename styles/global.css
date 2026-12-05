@@ -13,11 +13,6 @@
 	src: url('../assets/fonts/GothamReg/Gotham/Gotham-Medium.otf');
 }
 
-@font-face {
-	font-family: 'iCielGotham';
-	src: url('../assets/fonts/iciel-gotham-cdnfonts/icielgothammediumregular.otf');
-}
-
 /* START OF GLOBAL STYLES */
 :root {
 	--color-blurple: #7289da;
@@ -28,7 +23,7 @@
 	--color-grey-dark: #242629;
 	--color-actually-black: #000000;
 	--color-fantastic-green: #00ae7a;
-    --color-web-engine-red: rgb(183, 0, 0);
+    --color-web-engine-red: #fc6602;
 	--color-web-engine-red-dark: rgb(126, 0, 0);
 	--color-web-engine-red-highlight: rgb(158, 0, 0);
     --color-really-light-grey: rgb(206, 206, 206);
@@ -117,22 +112,23 @@ button:hover{
 
 .classic-btn{
     width: fit-content;
-    transform: translateY(-2rem);
     background-color: var(--color-web-engine-red);
     color: white;
     border-radius: 25px;
-    padding: 0.3rem;
-    padding-right: 0.5rem;
+    padding: 0.6rem;
+    padding-right: 1.5rem;
+	padding-left: 1.5rem;
     border: none;
     cursor: pointer;
     display: flex;
     align-items: center;
-	margin: 0.3rem;
+	margin: 0.6rem;
 	scale: 1;
+	font-size: 1rem;
 }
 
 .classic-btn:hover{
-    background-color: red;
+    background-color: orange;
 }
 
 
